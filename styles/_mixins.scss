@@ -1,0 +1,14 @@
+@mixin footer($bg-color, $padding, $display) {
+    background-color: $bg-color;
+    padding: $padding;
+    display: $display;
+}
+
+@mixin secondpart-p($font-size, $font-family, $font-weight, $font-style, $margin-bottom) {
+
+    font-size: $font-size;
+    font-family: $font-family;
+    font-weight: $font-weight;
+    font-style: $font-style;
+    margin-bottom: $margin-bottom;
+}
